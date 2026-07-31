@@ -1,0 +1,55 @@
+.about-section {
+  position: relative;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1.25rem;
+}
+
+.about-card {
+  background: linear-gradient(180deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.95));
+  border: 1px solid var(--border);
+  border-radius: 1.2rem;
+  padding: 1.4rem;
+  box-shadow: 0 18px 40px rgba(2, 8, 23, 0.24);
+}
+
+.about-card-large {
+  min-height: 100%;
+}
+
+.about-card h3 {
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+  color: var(--text-strong);
+}
+
+.about-card p {
+  color: var(--text-muted);
+  margin-bottom: 0.8rem;
+}
+
+.about-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.quick-facts {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 0.8rem;
+}
+
+.quick-facts li {
+  color: var(--text-muted);
+  padding-left: 0.8rem;
+  border-left: 2px solid rgba(56, 189, 248, 0.3);
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
